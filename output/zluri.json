@@ -1,0 +1,40 @@
+[
+  {
+    "module": "General Usage",
+    "description": "This module covers general usage related features.",
+    "confidence_score": 1.0,
+    "submodules": {
+      "Submodule 1": "zluri help center help center explore our help center for quick answers, detailed guides, and troubleshooting tips\u2014all d...",
+      "Submodule 2": "here's how google workspace integration integrate google workspace with zluri azure ad integration integrate azure ad wi...",
+      "Submodule 3": "welcome to zluri help docs companies face several challenges in managing their software as a service (saas) environments..."
+    }
+  },
+  {
+    "module": "Account Management",
+    "description": "This module covers account management related features.",
+    "confidence_score": 1.0,
+    "submodules": {
+      "Submodule 1": "getting started new to zluri? start here to set up your account and configure your organization\u2019s settings get started a...",
+      "Submodule 2": "licensed users helps identify over/under-licensed situations shows user engagement levels across apps discovery multiple...",
+      "Submodule 3": "actively used apps: total number of apps used in the current month & change in the number of apps used compared to the p..."
+    }
+  },
+  {
+    "module": "Privacy & Security",
+    "description": "This module covers privacy & security related features.",
+    "confidence_score": 0.5,
+    "submodules": {
+      "Submodule 1": "these problems lead to a lack of visibility and control over the applications and accesses within organizations, resulti...",
+      "Submodule 2": "application management overview zluri's application management module lets it and security teams discover, track, and ma...",
+      "Submodule 3": "admin configuration guide zluri\u2019s identity governance and administration (iga) platform enables it and security teams to..."
+    }
+  },
+  {
+    "module": "Content Sharing",
+    "description": "This module covers content sharing related features.",
+    "confidence_score": 0.05,
+    "submodules": {
+      "Submodule 1": "post-launch behavior once the certification is created, it will appear in either the ongoing or upcoming tab, depending ..."
+    }
+  }
+]

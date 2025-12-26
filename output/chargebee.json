@@ -1,0 +1,51 @@
+[
+  {
+    "module": "General Usage",
+    "description": "This module covers general usage related features.",
+    "confidence_score": 1.0,
+    "submodules": {
+      "Submodule 1": "chargebee docs docs support home home billing payments receivables revrec retention chargebee's product suite get a comp...",
+      "Submodule 2": "billing manage subscriptions, billing, and invoicing at scale...",
+      "Submodule 3": "subscriptions entitlements usage based billing checkout and portal explore more payments automate recurring payments for..."
+    }
+  },
+  {
+    "module": "Account Management",
+    "description": "This module covers account management related features.",
+    "confidence_score": 1.0,
+    "submodules": {
+      "Submodule 1": "revenue rules data processing & validation general ledger & accounting explore more retention reduce churn and grow life...",
+      "Submodule 2": "revenue rules data processing & validation general ledger & accounting explore more retention reduce churn and grow life...",
+      "Submodule 3": "accessing chargebee - chargebee docs docs support billing home billing payments receivables revrec retention api & more ..."
+    }
+  },
+  {
+    "module": "Privacy & Security",
+    "description": "This module covers privacy & security related features.",
+    "confidence_score": 0.5,
+    "submodules": {
+      "Submodule 1": "hosted payment pages chargebee's hosted payment pages not only prioritize the security of your customer's data but also ...",
+      "Submodule 2": "these pci-compliant pages are ready to use, ensuring that your business stays in line with stringent security standards ...",
+      "Submodule 3": "revrec protects your data from threats by employing strict security controls at every layer from physical all the way th..."
+    }
+  },
+  {
+    "module": "Content Sharing",
+    "description": "This module covers content sharing related features.",
+    "confidence_score": 0.25,
+    "submodules": {
+      "Submodule 1": "overview of chargebee retention reports navigating the dashboard retained revenue reporting reporting on experience perf...",
+      "Submodule 2": "go live frequently asked post-launch questions advanced concepts was this article helpful? yes no...",
+      "Submodule 3": "enabled or disabled off posted any payment is not collected..."
+    }
+  },
+  {
+    "module": "Reels & Stories",
+    "description": "This module covers reels & stories related features.",
+    "confidence_score": 0.1,
+    "submodules": {
+      "Submodule 1": "history  - this section contains the details of the quotes, invoices, credit notes, email logs, transactions, and events...",
+      "Submodule 2": "activity log - this sections displays the subscription history..."
+    }
+  }
+]

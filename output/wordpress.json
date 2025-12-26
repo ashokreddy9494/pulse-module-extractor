@@ -1,0 +1,42 @@
+[
+  {
+    "module": "General Usage",
+    "description": "This module covers general usage related features.",
+    "confidence_score": 1.0,
+    "submodules": {
+      "Submodule 1": "documentation \u2013 wordpress.org wordpress.org documentation documentation search wordpress overview learn about wordpress ...",
+      "Submodule 2": "where to start? are you new to wordpress? learn how to get started now...",
+      "Submodule 3": "faqs a list of common wordpress questions from the community..."
+    }
+  },
+  {
+    "module": "Reels & Stories",
+    "description": "This module covers reels & stories related features.",
+    "confidence_score": 0.2,
+    "submodules": {
+      "Submodule 1": "about wordpress learn more about the wordpress project and its history...",
+      "Submodule 2": "about wordpress learn more about the wordpress project and its history...",
+      "Submodule 3": "faqs faq i make changes and nothing happens faq installation faq my site was hacked faq troubleshooting faq work with wo..."
+    }
+  },
+  {
+    "module": "Account Management",
+    "description": "This module covers account management related features.",
+    "confidence_score": 0.3,
+    "submodules": {
+      "Submodule 1": "security everything you need to know to protect your site, from password best practices to privacy...",
+      "Submodule 2": "security everything you need to know to protect your site, from password best practices to privacy...",
+      "Submodule 3": "installation hosting wordpress search engine optimization troubleshoot login issues use automated installation show all ..."
+    }
+  },
+  {
+    "module": "Content Sharing",
+    "description": "This module covers content sharing related features.",
+    "confidence_score": 1.0,
+    "submodules": {
+      "Submodule 1": "publishing learn how to create and publish your content...",
+      "Submodule 2": "text blocks learn about the basic text blocks that make up the main content of your website...",
+      "Submodule 3": "content suggestions report an error or change in the documentation issue tracker..."
+    }
+  }
+]
